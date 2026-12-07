@@ -104,7 +104,9 @@ export function useLang() {
     saveLang(l);
     if (l === 'ko') {
       /* 원래 한글 화면은 새로 그려서 복원 */
-      const u = new URL(location.href); u.searchParams.delete('lang'); location.replace(u.toString());
+      const u = new URL(location.href);
+      /* 주소가 같으면(#페이지만 있는 경우) replace가 새로고침을 하지 않으므로 reload */
+      if (u.searchParams.has('lang')) { u.searchParams.delete('lang'); location.replace(u.toString()); } else location.reload();
       return;
     }
     setLang(l);

@@ -3340,52 +3340,6 @@
       ]
     },
     {
-      "id": "legacy-album-155",
-      "sourceId": "155",
-      "category": "국제 학술활동",
-      "title": "한국ITS학회 2022년 국제학술대회",
-      "eventYear": "2022",
-      "postedDate": "2023-02-21",
-      "listedImageCount": 3,
-      "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=155",
-      "note": "한국ITS학회 행사이지만 국제학술대회이므로 국제 행사로 제안.",
-      "description": "",
-      "images": [
-        {
-          "path": "/album-photos/legacy-album-155-01.webp",
-          "caption": "",
-          "width": 2488,
-          "height": 1701,
-          "sourceUrl": "http://tris.hanyang.ac.kr/upload/board_photo/220615-18%20KITS(1).JPG",
-          "sha256": "c504710a8c4e7824e989e575a4f792e938a3b5565e72fb6bdfe83d89fbff9502",
-          "bytes": 952601
-        }
-      ]
-    },
-    {
-      "id": "legacy-album-154",
-      "sourceId": "154",
-      "category": "국내 학술활동",
-      "title": "2022 대한교통학회 제86회 학술발표회",
-      "eventYear": "2022",
-      "postedDate": "2023-02-21",
-      "listedImageCount": 1,
-      "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=154",
-      "note": "",
-      "description": "",
-      "images": [
-        {
-          "path": "/album-photos/legacy-album-154-01.webp",
-          "caption": "",
-          "width": 1018,
-          "height": 764,
-          "sourceUrl": "https://tris.hanyang.ac.kr/upload/board_photo/220421-22 2022-1 KORST.jpg",
-          "sha256": "a6ef1723a3651b0150e572138d8fd03abbe48d04292732864272d04b630bc37f",
-          "bytes": 343718
-        }
-      ]
-    },
-    {
       "id": "legacy-album-153",
       "sourceId": "153",
       "category": "국제 학술활동",
@@ -3598,6 +3552,52 @@
       "driveStamp": "1hkG2aLWJjfU5Zxu8CHJPS8p9lQNRwXfC2026-10-23T12:46:45.133Z|1W9675nt69K5fVFKUPnxa2bZQDObVnUgl2026-10-23T12:46:48.638Z"
     },
     {
+      "id": "legacy-album-155",
+      "sourceId": "155",
+      "category": "국제 학술활동",
+      "title": "한국ITS학회 2022년 국제학술대회",
+      "eventYear": "2022",
+      "postedDate": "2022-06-16",
+      "listedImageCount": 3,
+      "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=155",
+      "note": "한국ITS학회 행사이지만 국제학술대회이므로 국제 행사로 제안.",
+      "description": "",
+      "images": [
+        {
+          "path": "/album-photos/legacy-album-155-01.webp",
+          "caption": "",
+          "width": 2488,
+          "height": 1701,
+          "sourceUrl": "http://tris.hanyang.ac.kr/upload/board_photo/220615-18%20KITS(1).JPG",
+          "sha256": "c504710a8c4e7824e989e575a4f792e938a3b5565e72fb6bdfe83d89fbff9502",
+          "bytes": 952601
+        }
+      ]
+    },
+    {
+      "id": "legacy-album-154",
+      "sourceId": "154",
+      "category": "국내 학술활동",
+      "title": "2022 대한교통학회 제86회 학술발표회",
+      "eventYear": "2022",
+      "postedDate": "2022-04-22",
+      "listedImageCount": 1,
+      "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=154",
+      "note": "",
+      "description": "",
+      "images": [
+        {
+          "path": "/album-photos/legacy-album-154-01.webp",
+          "caption": "",
+          "width": 1018,
+          "height": 764,
+          "sourceUrl": "https://tris.hanyang.ac.kr/upload/board_photo/220421-22 2022-1 KORST.jpg",
+          "sha256": "a6ef1723a3651b0150e572138d8fd03abbe48d04292732864272d04b630bc37f",
+          "bytes": 343718
+        }
+      ]
+    },
+    {
       "id": "drive-1CNcAM0yms_AL61aWxFsB2XEfWi_t7rxv",
       "sourceId": "1CNcAM0yms_AL61aWxFsB2XEfWi_t7rxv",
       "category": "국제 학술활동",
@@ -3638,29 +3638,6 @@
           "sourceUrl": "https://tris.hanyang.ac.kr/upload/board_photo/KakaoTalk_20220103_125801540.jpg",
           "sha256": "942ec86c20f8b647e84f1622d6fa30992a94f923c7068a141132354ca94a6123",
           "bytes": 2219778
-        }
-      ]
-    },
-    {
-      "id": "legacy-album-149",
-      "sourceId": "149",
-      "category": "국내 학술활동",
-      "title": "2021 대한교통학회 제85회 학술발표회",
-      "eventYear": "2021",
-      "postedDate": "2022-01-03",
-      "listedImageCount": 2,
-      "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=149",
-      "note": "",
-      "description": "",
-      "images": [
-        {
-          "path": "/album-photos/legacy-album-149-01.webp",
-          "caption": "",
-          "width": 1280,
-          "height": 960,
-          "sourceUrl": "https://tris.hanyang.ac.kr/upload/board_photo/KakaoTalk_20220103_103456338_02.jpg",
-          "sha256": "5966b83fbdcbdf0e6beed0e4e33d273dea8032a56d8fb900a1322d3311ed841f",
-          "bytes": 367530
         }
       ]
     },
@@ -3709,12 +3686,35 @@
       "driveStamp": "1djXRz_G_CvEBoQPDOan7TgUY_8QbE61Y2026-10-23T12:52:36.901Z"
     },
     {
+      "id": "legacy-album-149",
+      "sourceId": "149",
+      "category": "국내 학술활동",
+      "title": "2021 대한교통학회 제85회 학술발표회",
+      "eventYear": "2021",
+      "postedDate": "2021-11-11",
+      "listedImageCount": 2,
+      "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=149",
+      "note": "",
+      "description": "",
+      "images": [
+        {
+          "path": "/album-photos/legacy-album-149-01.webp",
+          "caption": "",
+          "width": 1280,
+          "height": 960,
+          "sourceUrl": "https://tris.hanyang.ac.kr/upload/board_photo/KakaoTalk_20220103_103456338_02.jpg",
+          "sha256": "5966b83fbdcbdf0e6beed0e4e33d273dea8032a56d8fb900a1322d3311ed841f",
+          "bytes": 367530
+        }
+      ]
+    },
+    {
       "id": "legacy-album-146",
       "sourceId": "146",
       "category": "국내 학술활동",
       "title": "2021년 한국ITS학회 춘계학술대회",
       "eventYear": "2021",
-      "postedDate": "2021-05-28",
+      "postedDate": "2021-04-23",
       "listedImageCount": 1,
       "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=146",
       "note": "",
@@ -3737,7 +3737,7 @@
       "category": "국내 학술활동",
       "title": "2021 대한교통학회 제84회 학술발표회",
       "eventYear": "2021",
-      "postedDate": "2021-05-28",
+      "postedDate": "2021-02-26",
       "listedImageCount": 1,
       "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=145",
       "note": "",
@@ -3760,7 +3760,7 @@
       "category": "국내 학술활동",
       "title": "2020년 한국ITS학회 추계학술대회",
       "eventYear": "2020",
-      "postedDate": "2021-05-28",
+      "postedDate": "2020-11-02",
       "listedImageCount": 1,
       "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=144",
       "note": "",
@@ -3783,7 +3783,7 @@
       "category": "국내 학술활동",
       "title": "2020년도 대한교통학회 제 83회 추계 학술발표회",
       "eventYear": "2020",
-      "postedDate": "2020-11-02",
+      "postedDate": "2020-10-03",
       "listedImageCount": 2,
       "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=140",
       "note": "",
@@ -3959,29 +3959,6 @@
       "driveStamp": "1ptUP96jHyrErVX3zwAYmnS_o0Oouu3P-2026-10-23T12:46:03.908Z|1T_2pvswmg-C69NoT0AjkHfBYFj4f0owv2026-10-23T12:46:07.606Z|1zJKvSq2YTcp3_YOvzPanlDGrZ1flPtUp2026-10-23T12:46:13.663Z"
     },
     {
-      "id": "legacy-album-126",
-      "sourceId": "126",
-      "category": "국내 학술활동",
-      "title": "2019년도 추계학술대회 대한교통학회 제 81회 학술발표회",
-      "eventYear": "2019",
-      "postedDate": "2019-11-27",
-      "listedImageCount": 1,
-      "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=126",
-      "note": "",
-      "description": "",
-      "images": [
-        {
-          "path": "/album-photos/legacy-album-126-01.webp",
-          "caption": "",
-          "width": 1008,
-          "height": 756,
-          "sourceUrl": "https://tris.hanyang.ac.kr/upload/board_photo/KakaoTalk_20191127_160057810_01.jpg",
-          "sha256": "a905b69d4634b0fd1cbf846e3a59a1a51a6b970dada7b68915c234a8c93ae135",
-          "bytes": 374325
-        }
-      ]
-    },
-    {
       "id": "legacy-album-121",
       "sourceId": "121",
       "category": "국제 학술활동",
@@ -4074,6 +4051,29 @@
         }
       ],
       "driveStamp": "1959AerdsKgIL6Ulh4hEgXh270jsbQpz_2026-10-23T12:45:52.608Z|1Ckb7hpNOvAJbXP-NADLqox4WsDvK7KUa2026-10-23T12:45:58.074Z"
+    },
+    {
+      "id": "legacy-album-126",
+      "sourceId": "126",
+      "category": "국내 학술활동",
+      "title": "2019년도 추계학술대회 대한교통학회 제 81회 학술발표회",
+      "eventYear": "2019",
+      "postedDate": "2019-09-27",
+      "listedImageCount": 1,
+      "sourceUrl": "https://tris.hanyang.ac.kr/photo_album/view_hi.php?num=126",
+      "note": "",
+      "description": "",
+      "images": [
+        {
+          "path": "/album-photos/legacy-album-126-01.webp",
+          "caption": "",
+          "width": 1008,
+          "height": 756,
+          "sourceUrl": "https://tris.hanyang.ac.kr/upload/board_photo/KakaoTalk_20191127_160057810_01.jpg",
+          "sha256": "a905b69d4634b0fd1cbf846e3a59a1a51a6b970dada7b68915c234a8c93ae135",
+          "bytes": 374325
+        }
+      ]
     },
     {
       "id": "legacy-album-119",
