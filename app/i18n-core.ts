@@ -16,6 +16,9 @@ function rr(word: string) {
   }
   return out.replace(/^r/, 'r');
 }
+/* 지명: 사전에 없으면 로마자 (예: 부산 → Busan) */
+const CITY: Record<string, string> = {'부산': 'Busan', '서울': 'Seoul', '제주': 'Jeju', '대전': 'Daejeon', '대구': 'Daegu', '광주': 'Gwangju', '인천': 'Incheon', '울산': 'Ulsan', '수원': 'Suwon', '강릉': 'Gangneung', '경주': 'Gyeongju', '여수': 'Yeosu', '세종': 'Sejong', '춘천': 'Chuncheon', '전주': 'Jeonju', '창원': 'Changwon', '포항': 'Pohang', '속초': 'Sokcho', '평창': 'Pyeongchang', '안산': 'Ansan', '고양': 'Goyang', '일산': 'Ilsan', '송도': 'Songdo', '원주': 'Wonju', '청주': 'Cheongju', '천안': 'Cheonan', '목포': 'Mokpo', '통영': 'Tongyeong', '거제': 'Geoje', '대구경북': 'Daegu-Gyeongbuk', '서귀포': 'Seogwipo', '군산': 'Gunsan', '익산': 'Iksan', '김해': 'Gimhae', '안동': 'Andong'};
+export function place(s: string) { const n = s.trim(); if (CITY[n]) return CITY[n]; const r = rr(n); return r.charAt(0).toUpperCase() + r.slice(1); }
 export function romanize(name: string, known: Dict) {
   const n = name.replace(/\s+/g, '');
   if (known[n]) return known[n];
@@ -51,6 +54,11 @@ export function makeTranslator(dict: Dict, names: Dict, miss?: Set<string>) {
     [/^♣축졸업♣\s*(.+)$/, m => t(m[1])],
     [/^([가-힣]{2,5}) 박사 졸업식?$/, m => 'Ph.D. Graduation of ' + nm(m[1])],
     [/^([가-힣]{2,5}) 석사 졸업식?$/, m => 'M.S. Graduation of ' + nm(m[1])],
+    /* 드라이브에 새로 올라오는 앨범 제목 자동 번역 (사전에 없을 때) */
+    [/^([가-힣]{2,5}) ?(박사|교수|PM|프로)?님? (특강|세미나|강연)$/, m => (m[3] === '특강' ? 'Special Lecture' : m[3] === '세미나' ? 'Seminar' : 'Talk') + ' by ' + (m[2] ? ({박사: 'Dr. ', 교수: 'Prof. ', PM: 'PM ', 프로: ''} as Record<string, string>)[m[2]] : '') + nm(m[1])],
+    [/^([가-힣]{2,5}) ?(박사|교수)?님? (생일|생신)(?:파티)?$/, m => (m[2] === '박사' ? 'Dr. ' : m[2] === '교수' ? 'Prof. ' : '') + nm(m[1]) + "'s Birthday"],
+    [/^(\d{4})년 (\d{1,2})월 (.+)$/, m => t(m[3]) + ` (${['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'Jun.', 'Jul.', 'Aug.', 'Sep.', 'Oct.', 'Nov.', 'Dec.'][+m[2] - 1] || m[2]} ${m[1]})`],
+    [/^(.*[가-힣].*) \(([가-힣]{2,6})\)$/, m => t(m[1]) + ' (' + (dict[m[2]] ?? place(m[2])) + ')'],
     /* APA: 저자. (연도). 제목. 학술지, 권(호), 쪽. */
     [/^(.+?)\. \((\d{4}[a-z]?)\)\. (.+)\. ([^.]+?)((?:, [^.]*)?\.?)$/, m => {
       const authors = m[1].split(/,\s*(?:&\s*)?|\s*&\s*/).filter(Boolean).map(nm);

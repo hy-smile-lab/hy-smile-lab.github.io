@@ -34,6 +34,9 @@ jobs:
           GDRIVE_SA_KEY: ${{ secrets.GDRIVE_SA_KEY }}
           DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
         run: node scripts/sync-drive.mjs
+      - name: 영문 번역 누락 확인
+        continue-on-error: true
+        run: node --experimental-strip-types scripts/check-i18n.mts >> "$GITHUB_STEP_SUMMARY"
       - name: 바뀐 자료 저장소에 기록
         run: |
           if [ -n "$(git status --porcelain public)" ]; then
