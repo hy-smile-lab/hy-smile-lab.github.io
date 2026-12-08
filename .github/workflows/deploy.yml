@@ -44,6 +44,7 @@ jobs:
             git config user.email "noreply@hanyang.ac.kr"
             git add public
             git commit -m "공유드라이브 자료 자동 반영"
+            git pull --rebase -X theirs origin main || (git rebase --abort; git pull --no-rebase -X ours origin main)
             git push
           fi
       - name: 배포 경로 결정
