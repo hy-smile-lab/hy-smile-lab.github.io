@@ -14,6 +14,7 @@ import path from 'node:path';
 import {JWT} from 'google-auth-library';
 import sharp from 'sharp';
 import {readWorkbook, convert} from './convert-achievements.mjs';
+import {normalizeAlbumTitle} from './album-title.mjs';
 
 const PUB = path.resolve('public');
 const key = process.env.GDRIVE_SA_KEY, root = process.env.DRIVE_FOLDER_ID;
@@ -75,6 +76,7 @@ if (sheet) {
 const albumRoot = files.find(f => isFolder(f) && /앨범/.test(f.name));
 if (albumRoot) {
   const albums = readJson('albums.json');
+  const achievementsForTitles = readJson('achievements.json');
   const rotateExtra = (fs.existsSync(path.join(PUB, 'overrides.json')) ? readJson('overrides.json') : {}).rotatePhotos || {};
   const seen = new Set();
   for (const cat of (await list(albumRoot.id)).filter(isFolder)) {
@@ -83,11 +85,13 @@ if (albumRoot) {
     for (const ch of children) { if (/^\d{4}$/.test(ch.name.trim())) folders.push(...(await list(ch.id)).filter(isFolder)); else folders.push(ch); }
     for (const folder of folders) {
       const id = 'drive-' + folder.id; seen.add(id);
-      const {posted, title} = parseName(folder.name, folder.modifiedTime);
+      const parsed = parseName(folder.name, folder.modifiedTime), posted = parsed.posted;
+      /* 폴더 이름을 제각각 적어도 같은 형식의 제목으로 정리 (scripts/album-title.mjs) */
+      const title = normalizeAlbumTitle(parsed.title, posted, achievementsForTitles);
       const photos = (await list(folder.id)).filter(f => /^image\/(jpeg|png|webp)$/.test(f.mimeType)).sort((a, b) => a.name.localeCompare(b.name, 'ko'));
       const stamp = photos.map(p => p.id + p.modifiedTime).join('|');
       const old = albums.items.find(a => a.id === id);
-      if (old && old.driveStamp === stamp && old.title === title && old.category === cat.name.trim()) continue;
+      if (old && old.driveStamp === stamp && old.category === cat.name.trim()) { if (old.title !== title) { console.log('앨범 제목 정리: ' + old.title + ' → ' + title); old.title = title; } continue; }
       const images = [];
       for (const p of photos) {
         const rel = `/album-photos/${id}-${String(images.length + 1).padStart(2, '0')}.webp`;
