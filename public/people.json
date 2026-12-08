@@ -209,26 +209,6 @@
   ],
   "alumni": [
     {
-      "id": "alumni-11",
-      "name": "김미정",
-      "role": "연구원",
-      "affiliation": "한국교통연구원",
-      "research": "",
-      "email": "mijeong1@koti.re.kr",
-      "photo": "/people/alumni-11-silver-cutout-v2.webp",
-      "sections": []
-    },
-    {
-      "id": "alumni-15",
-      "name": "김정미",
-      "role": "연구원",
-      "affiliation": "한국교통안전공단",
-      "research": "",
-      "email": "kokoko_v@naver.com",
-      "photo": "",
-      "sections": []
-    },
-    {
       "id": "alumni-1",
       "name": "김준형",
       "role": "책임",
@@ -239,13 +219,23 @@
       "sections": []
     },
     {
-      "id": "alumni-5",
-      "name": "김태진",
-      "role": "ERP Division/Senior Manager",
-      "affiliation": "SK CNC",
+      "id": "alumni-2",
+      "name": "송태진",
+      "role": "조교수",
+      "affiliation": "충북대학교",
       "research": "",
-      "email": "rxw8566@nate.com",
-      "photo": "/people/alumni-5-silver-cutout-v2.webp",
+      "email": "tj@chungbuk.ac.kr",
+      "photo": "/people/alumni-2-silver-cutout-v2.webp",
+      "sections": []
+    },
+    {
+      "id": "alumni-3",
+      "name": "박준형",
+      "role": "Air Resources Engineer",
+      "affiliation": "California Environmental Protection Agency",
+      "research": "",
+      "email": "junhyeong.park@arb.ca.gov",
+      "photo": "/people/alumni-3-silver-cutout-v2.webp",
       "sections": []
     },
     {
@@ -261,13 +251,73 @@
       "photoNote": "AI 해상도 보정본. 원본 별도 보관."
     },
     {
-      "id": "alumni-3",
-      "name": "박준형",
-      "role": "Air Resources Engineer",
-      "affiliation": "California Environmental Protection Agency",
+      "id": "alumni-5",
+      "name": "김태진",
+      "role": "ERP Division/Senior Manager",
+      "affiliation": "SK CNC",
       "research": "",
-      "email": "junhyeong.park@arb.ca.gov",
-      "photo": "/people/alumni-3-silver-cutout-v2.webp",
+      "email": "rxw8566@nate.com",
+      "photo": "/people/alumni-5-silver-cutout-v2.webp",
+      "sections": []
+    },
+    {
+      "id": "alumni-6",
+      "name": "임희섭",
+      "role": "연구위원",
+      "affiliation": "청주시정연구원",
+      "research": "",
+      "email": "hrim@cheri.re.kr",
+      "photo": "",
+      "sections": []
+    },
+    {
+      "id": "alumni-7",
+      "name": "홍성민",
+      "role": "연구위원",
+      "affiliation": "화성시연구원",
+      "research": "",
+      "email": "sungminhong507@hi.re.kr",
+      "photo": "/people/alumni-7-silver-cutout-v2.webp",
+      "sections": []
+    },
+    {
+      "id": "alumni-8",
+      "name": "최새로나",
+      "role": "과장",
+      "affiliation": "한국교통안전공단",
+      "research": "",
+      "email": "saerona@kotsa.or.kr",
+      "photo": "/people/alumni-8-silver-cutout-v2.webp",
+      "sections": []
+    },
+    {
+      "id": "alumni-9",
+      "name": "주신혜",
+      "role": "책임연구원",
+      "affiliation": "한국교통안전공단",
+      "research": "",
+      "email": "shinhye0401@kotsa.or.kr",
+      "photo": "/people/alumni-9-silver-cutout-v2.webp",
+      "sections": []
+    },
+    {
+      "id": "alumni-10",
+      "name": "정은비",
+      "role": "실원",
+      "affiliation": "한국철도기술연구원",
+      "research": "",
+      "email": "jeb0120@krri.re.kr",
+      "photo": "/people/alumni-10-silver-cutout-v2.webp",
+      "sections": []
+    },
+    {
+      "id": "alumni-11",
+      "name": "김미정",
+      "role": "연구원",
+      "affiliation": "한국교통연구원",
+      "research": "",
+      "email": "mijeong1@koti.re.kr",
+      "photo": "/people/alumni-11-silver-cutout-v2.webp",
       "sections": []
     },
     {
@@ -278,16 +328,6 @@
       "research": "",
       "email": "mjmandoo@kcl.re.kr",
       "photo": "/people/alumni-12-silver-cutout-v2.webp",
-      "sections": []
-    },
-    {
-      "id": "alumni-2",
-      "name": "송태진",
-      "role": "조교수",
-      "affiliation": "충북대학교",
-      "research": "",
-      "email": "tj@chungbuk.ac.kr",
-      "photo": "/people/alumni-2-silver-cutout-v2.webp",
       "sections": []
     },
     {
@@ -303,56 +343,6 @@
       "photoNote": "AI 해상도 보정본. 원본 별도 보관."
     },
     {
-      "id": "alumni-6",
-      "name": "임희섭",
-      "role": "연구위원",
-      "affiliation": "청주시정연구원",
-      "research": "",
-      "email": "hrim@cheri.re.kr",
-      "photo": "",
-      "sections": []
-    },
-    {
-      "id": "alumni-10",
-      "name": "정은비",
-      "role": "실원",
-      "affiliation": "한국철도기술연구원",
-      "research": "",
-      "email": "jeb0120@krri.re.kr",
-      "photo": "/people/alumni-10-silver-cutout-v2.webp",
-      "sections": []
-    },
-    {
-      "id": "alumni-9",
-      "name": "주신혜",
-      "role": "책임연구원",
-      "affiliation": "한국교통안전공단",
-      "research": "",
-      "email": "shinhye0401@kotsa.or.kr",
-      "photo": "/people/alumni-9-silver-cutout-v2.webp",
-      "sections": []
-    },
-    {
-      "id": "alumni-8",
-      "name": "최새로나",
-      "role": "과장",
-      "affiliation": "한국교통안전공단",
-      "research": "",
-      "email": "saerona@kotsa.or.kr",
-      "photo": "/people/alumni-8-silver-cutout-v2.webp",
-      "sections": []
-    },
-    {
-      "id": "alumni-7",
-      "name": "홍성민",
-      "role": "연구위원",
-      "affiliation": "화성시연구원",
-      "research": "",
-      "email": "sungminhong507@hi.re.kr",
-      "photo": "/people/alumni-7-silver-cutout-v2.webp",
-      "sections": []
-    },
-    {
       "id": "alumni-14",
       "name": "박현진",
       "role": "책임연구원",
@@ -365,6 +355,16 @@
       "photoNote": "AI 해상도 보정본. 원본 별도 보관."
     },
     {
+      "id": "alumni-15",
+      "name": "김정미",
+      "role": "연구원",
+      "affiliation": "한국교통안전공단",
+      "research": "",
+      "email": "kokoko_v@naver.com",
+      "photo": "",
+      "sections": []
+    },
+    {
       "id": "alumni-16",
       "name": "오민수",
       "role": "책임연구원",
@@ -372,6 +372,16 @@
       "research": "",
       "email": "minsoo01.oh@samsung.com",
       "photo": "/people/alumni-16-silver-cutout-v2.webp",
+      "sections": []
+    },
+    {
+      "id": "alumni-17",
+      "name": "이설영",
+      "role": "연구위원",
+      "affiliation": "서울연구원",
+      "research": "",
+      "email": "lsy0717@si.re.kr",
+      "photo": "/people/alumni-17-silver-cutout-v2.webp",
       "sections": []
     },
     {
@@ -392,16 +402,6 @@
       "research": "",
       "email": "wangzhuyuanava@hotmail.com",
       "photo": "/people/alumni-19-silver-cutout-v2.webp",
-      "sections": []
-    },
-    {
-      "id": "alumni-17",
-      "name": "이설영",
-      "role": "연구위원",
-      "affiliation": "서울연구원",
-      "research": "",
-      "email": "lsy0717@si.re.kr",
-      "photo": "/people/alumni-17-silver-cutout-v2.webp",
       "sections": []
     },
     {
