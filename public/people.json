@@ -367,19 +367,12 @@
     {
       "id": "alumni-16",
       "name": "오민수",
-      "role": "",
+      "role": "책임연구원",
       "affiliation": "삼성화재",
       "research": "",
-      "email": "",
+      "email": "minsoo01.oh@samsung.com",
       "photo": "/people/alumni-16-silver-cutout-v2.webp",
-      "sections": [
-        {
-          "title": "이전 연락처",
-          "items": [
-            "minsoo.oh.ctr@dot.gov (이전 직장 주소 · 현재 사용 여부 미확인)"
-          ]
-        }
-      ]
+      "sections": []
     },
     {
       "id": "alumni-18",
