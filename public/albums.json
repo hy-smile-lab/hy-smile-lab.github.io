@@ -13,6 +13,72 @@
   "imageCountNote": "사진 원본을 내려받아 파일 형식과 크기를 검증했습니다. 원본 사진은 편집하지 않고 보관합니다.",
   "items": [
     {
+      "id": "drive-1XBjmNwrDCkuHOwSgfZfotirXVGiMiY_v",
+      "sourceId": "1XBjmNwrDCkuHOwSgfZfotirXVGiMiY_v",
+      "category": "연구 및 대외활동",
+      "title": "모빌리티 혁신성장 포럼",
+      "eventYear": "2026",
+      "postedDate": "2026-12-16",
+      "listedImageCount": 2,
+      "sourceUrl": "",
+      "note": "공유드라이브 동기화",
+      "description": "",
+      "images": [
+        {
+          "path": "/album-photos/drive-1XBjmNwrDCkuHOwSgfZfotirXVGiMiY_v-01.webp",
+          "caption": "",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "path": "/album-photos/drive-1XBjmNwrDCkuHOwSgfZfotirXVGiMiY_v-02.webp",
+          "caption": "",
+          "width": 1440,
+          "height": 1080
+        }
+      ],
+      "driveStamp": "1R2uKFFHJXjw-v6fUk5ofdEUL28SIOQo22026-12-17T00:28:07.731Z|1wfMs4dZbGP9DHS6qgwjMw5zYrNdrWfXD2026-12-17T00:28:15.962Z"
+    },
+    {
+      "id": "drive-1W3aeMKLP9SwIaN0tO-7pST880GMTmynd",
+      "sourceId": "1W3aeMKLP9SwIaN0tO-7pST880GMTmynd",
+      "category": "국제 학술활동",
+      "title": "ISAAP 2026 (중국)",
+      "eventYear": "2026",
+      "postedDate": "2026-12-09",
+      "listedImageCount": 4,
+      "sourceUrl": "",
+      "note": "공유드라이브 동기화",
+      "description": "",
+      "images": [
+        {
+          "path": "/album-photos/drive-1W3aeMKLP9SwIaN0tO-7pST880GMTmynd-01.webp",
+          "caption": "",
+          "width": 900,
+          "height": 1600
+        },
+        {
+          "path": "/album-photos/drive-1W3aeMKLP9SwIaN0tO-7pST880GMTmynd-02.webp",
+          "caption": "",
+          "width": 900,
+          "height": 1600
+        },
+        {
+          "path": "/album-photos/drive-1W3aeMKLP9SwIaN0tO-7pST880GMTmynd-03.webp",
+          "caption": "",
+          "width": 900,
+          "height": 1600
+        },
+        {
+          "path": "/album-photos/drive-1W3aeMKLP9SwIaN0tO-7pST880GMTmynd-04.webp",
+          "caption": "",
+          "width": 1440,
+          "height": 1080
+        }
+      ],
+      "driveStamp": "1wDDqCfpufnvEPy2rQT_ZH7Jptf_JgSGC2026-12-17T00:34:53.904Z|19PSv2BTr86oXdBzjxAhXvmV1hknkx--O2026-12-17T00:34:40.668Z|1zScCh_bHup_Ux06KmMjkaVeDbQa2Zwj92026-12-17T00:34:28.270Z|1vBUzhqoVOq0O4agsbGt2GDUsqDcMLd1K2026-12-17T00:29:12.885Z"
+    },
+    {
       "id": "drive-1_R_9ItTAImSRZhWQCfV5CgFOvoM5KkuQ",
       "sourceId": "1_R_9ItTAImSRZhWQCfV5CgFOvoM5KkuQ",
       "category": "연구 및 대외활동",
