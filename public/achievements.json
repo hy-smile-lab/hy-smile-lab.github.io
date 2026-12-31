@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-11-06",
+  "updated": "2026-12-31",
   "sourceFile": "통합 실적 관리자료_20260908.xlsx",
-  "sourceDate": "2026-10-26",
+  "sourceDate": "2026-12-31",
   "items": [
     {
       "id": "achievement-0-154",
@@ -242,7 +242,7 @@
       }
     },
     {
-      "id": "achievement-6-48",
+      "id": "achievement-6-49",
       "kind": "수상실적",
       "title": "우수논문상",
       "date": "2026.04.24",
@@ -262,13 +262,13 @@
       "source": {
         "sheet": "5. 수상실적",
         "rows": [
-          48
+          49
         ],
-        "range": "A48:K48"
+        "range": "A49:K49"
       }
     },
     {
-      "id": "achievement-6-49",
+      "id": "achievement-6-50",
       "kind": "수상실적",
       "title": "우수논문상",
       "date": "2026.04.24",
@@ -288,9 +288,9 @@
       "source": {
         "sheet": "5. 수상실적",
         "rows": [
-          49
+          50
         ],
-        "range": "A49:K49"
+        "range": "A50:K50"
       }
     },
     {
@@ -359,6 +359,32 @@
         "source": "https://api.crossref.org/works/10.32604%2Fcmc.2026.076980",
         "matchedTitle": "Machine Learning-Based Analysis of Contributing Factors Affecting Autonomous Driving Behavior in Urban Mixed Traffic",
         "matchScore": 1
+      }
+    },
+    {
+      "id": "achievement-6-48",
+      "kind": "수상실적",
+      "title": "한국도로학회 학술상",
+      "date": "2026.03.12",
+      "year": "2026",
+      "authors": "",
+      "venue": "대한교통학회",
+      "fields": [
+        {
+          "label": "국내/국제",
+          "value": "국내"
+        },
+        {
+          "label": "수상내용",
+          "value": "진현석, 정아람, 오철"
+        }
+      ],
+      "source": {
+        "sheet": "5. 수상실적",
+        "rows": [
+          48
+        ],
+        "range": "A48:K48"
       }
     },
     {
@@ -499,6 +525,36 @@
           276
         ],
         "range": "A276:J276"
+      }
+    },
+    {
+      "id": "achievement-7-277",
+      "kind": "학술대회 참여",
+      "title": "데이터 기반 운전행태 평가지표 최적안 선정 방법론 개발",
+      "date": "2026 / 4.24",
+      "year": "2026",
+      "authors": "김민경",
+      "venue": "한국ITS학회 춘계학술대회",
+      "fields": [
+        {
+          "label": "공저자",
+          "value": "오철"
+        },
+        {
+          "label": "주관",
+          "value": "한국ITS학회"
+        },
+        {
+          "label": "장소",
+          "value": "제주한라대학교 한라컨벤션센터"
+        }
+      ],
+      "source": {
+        "sheet": "6. 학술대회 참여 ",
+        "rows": [
+          277
+        ],
+        "range": "A277:J277"
       }
     },
     {
@@ -22887,36 +22943,6 @@
           2
         ],
         "range": "A2:K2"
-      }
-    },
-    {
-      "id": "achievement-7-277",
-      "kind": "학술대회 참여",
-      "title": "데이터 기반 운전행태 평가지표 최적안 선정 방법론 개발",
-      "date": " / 4.24",
-      "year": "",
-      "authors": "김민경",
-      "venue": "한국ITS학회 춘계학술대회",
-      "fields": [
-        {
-          "label": "공저자",
-          "value": "오철"
-        },
-        {
-          "label": "주관",
-          "value": "한국ITS학회"
-        },
-        {
-          "label": "장소",
-          "value": "제주한라대학교 한라컨벤션센터"
-        }
-      ],
-      "source": {
-        "sheet": "6. 학술대회 참여 ",
-        "rows": [
-          277
-        ],
-        "range": "A277:J277"
       }
     }
   ]
